@@ -5,7 +5,7 @@ function M.setup()
     -- define the colors of the theme
     local colors = {
         bg     = "#2c301f",
-        fg     = "#fbfcc2",
+        fg     = "1e2026",
         red    = "#ff0000",
         green  = "#00ff00",
         blue   = "#0000ff",
