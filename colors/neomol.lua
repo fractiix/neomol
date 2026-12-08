@@ -1,1 +1,1 @@
-require("nmol").setup()
+require("neomol").setup()
